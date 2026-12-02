@@ -27,4 +27,6 @@ Published on [Maven Central](https://central.sonatype.com/namespace/net.osslabz)
 - [code-style](https://github.com/osslabz/code-style): Shared Java formatting profile for osslabz projects, as an IntelliJ code scheme and an Eclipse formatter profile.
 - [isfdb-engine-migration](https://github.com/osslabz/isfdb-engine-migration): Shell scripts that copy the ISFDB MySQL dump from MyISAM into an InnoDB database.
 
+I'm available for hire as a freelance software engineer, for projects in the blockchain, crypto, DeFi and Web3 space.
+
 Contact: raphael@osslabz.net
